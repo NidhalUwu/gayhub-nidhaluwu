@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NIDHAL'S FABULOUS BIRTHDAY 🌈💋</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Luckiest+Guy&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: 'Fredoka', cursive;
+    background: linear-gradient(
+        135deg,
+        #ff91d5,
+        #d5a1ff,
+        #a2e5ff,
+        #ffb4e9,
+        #ffdcf3
+    );
+    background-size: 400% 400%;
+    animation: backgroundMove 9s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes backgroundMove {
+    0%,100% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+}
+
+.container {
+    width: 90%;
+    max-width: 780px;
+    margin: 50px auto;
+    padding: 35px 25px;
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    background: #ffffff65;
+    backdrop-filter: blur(15px);
+    border: 4px solid white;
+    border-radius: 45px;
+    box-shadow: 0 15px 50px #ff38a555;
+}
+
+.top {
+    font-size: 55px;
+    animation: wiggle 2s infinite;
+}
+
+h1 {
+    font-family: 'Luckiest Guy', cursive;
+    font-size: clamp(2.7rem, 9vw, 5.5rem);
+    background: linear-gradient(
+        90deg,
+        #ff008c,
+        #9e00ff,
+        #008cff,
+        #00c99a,
+        #ffb000,
+        #ff008c
+    );
+    background-size: 300%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: rainbowText 4s linear infinite, wiggle 2s infinite;
+    filter: drop-shadow(3px 4px white);
+}
+
+@keyframes rainbowText {
+    to {background-position: 300% center;}
+}
+
+.name {
+    font-family: 'Luckiest Guy', cursive;
+    font-size: clamp(4rem, 15vw, 8rem);
+    color: #ff2baf;
+    -webkit-text-stroke: 2px white;
+    text-shadow:
+        5px 5px #a600ff,
+        9px 9px #ff75d0;
+    animation: bounce 1.5s infinite;
+    margin: 15px 0;
+}
+
+@keyframes bounce {
+    0%,100% {transform: translateY(0) rotate(-3deg);}
+    50% {transform: translateY(-15px) rotate(3deg);}
+}
+
+@keyframes wiggle {
+    0%,100% {transform: rotate(-2deg);}
+    50% {transform: rotate(2deg);}
+}
+
+.subtitle {
+    color: #a000a9;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.message {
+    background: white;
+    color: #d12a9d;
+    border: 4px dashed #ff8bcf;
+    border-radius: 30px;
+    padding: 25px;
+    font-size: 1.25rem;
+    line-height: 1.9;
+    box-shadow: 0 8px 20px #ff75d044;
+    margin: 25px 0;
+}
+
+button {
+    border: 4px solid white;
+    border-radius: 60px;
+    padding: 20px 35px;
+    font-family: 'Fredoka', cursive;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: white;
+    background: linear-gradient(45deg, #ff1493, #b000ff, #ff45c8);
+    box-shadow: 0 8px 0 #a00091, 0 12px 25px #ff38a566;
+    cursor: pointer;
+    transition: .2s;
+}
+
+button:hover {
+    transform: scale(1.12) rotate(-3deg);
+}
+
+button:active {
+    transform: translateY(6px);
+    box-shadow: none;
+}
+
+#surprise {
+    display: none;
+    font-family: 'Luckiest Guy', cursive;
+    font-size: 2rem;
+    color: #ff1493;
+    text-shadow: 2px 2px white;
+    margin-top: 30px;
+    animation: bounce .8s infinite;
+}
+
+footer {
+    color: #a000a9;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-top: 25px;
+}
+
+/* Floating decorations */
+
+.float {
+    position: fixed;
+    z-index: 1;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(110vh) rotate(0deg);
+    }
+    to {
+        transform: translateY(-120px) rotate(360deg);
+    }
+}
+
+/* Rainbow flying across screen */
+
+.rainbow {
+    position: fixed;
+    top: 10%;
+    left: -150px;
+    font-size: 90px;
+    z-index: 1;
+    pointer-events: none;
+    animation: rainbowFlight 9s linear infinite;
+}
+
+@keyframes rainbowFlight {
+    0% {left: -150px; top: 10%;}
+    50% {top: 80%;}
+    100% {left: 110%; top: 10%;}
+}
+
+/* KISS EXPLOSION */
+
+.kiss {
+    position: fixed;
+    z-index: 100;
+    pointer-events: none;
+    font-size: 35px;
+    animation: kissExplosion 2.5s ease-out forwards;
+}
+
+@keyframes kissExplosion {
+    0% {
+        opacity: 1;
+        transform: translate(0,0) scale(.3) rotate(0deg);
+    }
+    60% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+        transform:
+            translate(var(--x), var(--y))
+            scale(2.5)
+            rotate(var(--r));
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="rainbow">🌈</div>
+
+<div class="container">
+
+    <div class="top">🎀💖✨💋✨💖🎀</div>
+
+    <p class="subtitle">
+        ATTENTION EVERYONE!!! 💅
+    </p>
+
+    <h1>HAPPY BIRTHDAY</h1>
+
+    <div class="name">NIDHAL</div>
+
+    <div class="message">
+        🌈 THE WORLD'S MOST FABULOUS HUMAN 🌈
+        <br><br>
+
+        Born to SLAY 💅<br>
+        Destined to SHINE ✨<br>
+        Legally required to SERVE LOOKS 👑
+        <br><br>
+
+        May your life be full of rainbows,
+        glitter, fabulousness and unlimited drama.
+        <br><br>
+
+        STAY ICONIC, YOU ABSOLUTE QUEEN. 💋
+    </div>
+
+    <button onclick="kissExplosion()">
+        OPEN YOUR SURPRISE 💋
+    </button>
+
+    <div id="surprise">
+        MWAHHHHHH 💋💋💋<br>
+        YOU DESERVE ALL THE KISSES, BABYYYY 🌈
+    </div>
+
+    <footer>
+        NOVEMBER 20 • THE DAY FABULOUSNESS WAS BORN 👑
+    </footer>
+
+</div>
+
+<script>
+
+const decorations = [
+    "🌈","💖","✨","💅","🦄",
+    "🎀","💕","⭐","🌸","👑"
+];
+
+function createFloat() {
+    const el = document.createElement("div");
+    el.className = "float";
+    el.textContent =
+        decorations[Math.floor(Math.random()*decorations.length)];
+
+    el.style.left = Math.random()*100 + "vw";
+    el.style.fontSize = (20+Math.random()*35)+"px";
+    el.style.animationDuration = (5+Math.random()*8)+"s";
+
+    document.body.appendChild(el);
+
+    setTimeout(() => el.remove(), 14000);
+}
+
+setInterval(createFloat, 300);
+
+// KISS EXPLOSION 💋
+
+let exploded = false;
+
+function kissExplosion() {
+
+    document.getElementById("surprise").style.display = "block";
+
+    const kisses = ["💋","😘","💖","💕","💗","💄"];
+
+    // BIG INITIAL EXPLOSION
+    for(let i=0; i<120; i++) {
+        setTimeout(() => {
+
+            const kiss = document.createElement("div");
+            kiss.className = "kiss";
+            kiss.textContent =
+                kisses[Math.floor(Math.random()*kisses.length)];
+
+            kiss.style.left = (40+Math.random()*20)+"vw";
+            kiss.style.top = (40+Math.random()*20)+"vh";
+
+            kiss.style.setProperty("--x",
+                (Math.random()*1000-500)+"px");
+
+            kiss.style.setProperty("--y",
+                (Math.random()*1000-500)+"px");
+
+            kiss.style.setProperty("--r",
+                (Math.random()*720-360)+"deg");
+
+            document.body.appendChild(kiss);
+
+            setTimeout(() => kiss.remove(), 2600);
+
+        }, i*15);
+    }
+
+    // Extra kisses raining from the sky
+    for(let i=0; i<100; i++) {
+        setTimeout(() => {
+            const kiss = document.createElement("div");
+            kiss.className = "kiss";
+            kiss.textContent = "💋";
+            kiss.style.left = Math.random()*100+"vw";
+            kiss.style.top = "-50px";
+            kiss.style.setProperty("--x",
+                (Math.random()*200-100)+"px");
+            kiss.style.setProperty("--y",
+                (window.innerHeight+100)+"px");
+            kiss.style.setProperty("--r",
+                (Math.random()*360)+"deg");
+
+            document.body.appendChild(kiss);
+            setTimeout(() => kiss.remove(), 2600);
+        }, i*30);
+    }
+}
+
+</script>
+
+</body>
+</html>
